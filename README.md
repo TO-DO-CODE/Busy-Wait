@@ -33,6 +33,7 @@ Validamos el límite de stock con un productor rápido y un consumidor lento.
 - No hay desbordamiento de memoria ni consumo de CPU innecesario durante la espera.
 
 ![alt text](image-2.png)
+
 ![alt text](image-3.png)
 
 ---
@@ -47,4 +48,3 @@ mvn exec:java "-Dmode=monitor" "-DprodDelayMs=50" "-DconsDelayMs=1"
 ```powershell
 mvn exec:java "-Dmode=spin" "-DprodDelayMs=50" "-DconsDelayMs=1"
 ```
-
